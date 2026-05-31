@@ -1,0 +1,6 @@
+{
+  "name": "JournalFlow",
+  "description": "A dark mode customer journal with tag organization, INR currency default, biometric security, and device synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

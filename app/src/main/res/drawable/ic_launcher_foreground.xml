@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer accent rings -->
+    <path
+        android:pathData="M54,20 A34,34 0 1,1 53.9,20"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+    
+    <!-- Open Journal Book Shape -->
+    <!-- Left page -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M51,40 C43,37 34,40 28,43 L28,73 C34,70 43,67 51,70 Z" />
+    <!-- Right page -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M57,40 C65,37 74,40 80,43 L80,73 C74,70 65,67 57,70 Z" />
+    
+    <!-- Book binding/spine -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M51,39 h6 v35 h-6 z" />
+
+    <!-- Flowing feather quill or pen accent -->
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M66,32 C60,35 55,42 53,49 L55,51 C58,45 64,38 72,35 Z" />
+    
+    <!-- Journal lines left side -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M33,49 h12 M33,55 h12 M33,61 h12" />
+
+    <!-- Journal lines right side -->
+    <path
+        android:strokeColor="#64748B"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M63,49 h12 M63,55 h12 M63,61 h12" />
+</vector>
